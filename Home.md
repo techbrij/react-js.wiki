@@ -1,1 +1,1 @@
-Welcome to the react-js wiki!
+Welcome to New react-js wiki!
